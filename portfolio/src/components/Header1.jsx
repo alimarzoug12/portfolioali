@@ -11,12 +11,12 @@ const Header1 = ({ isMobileMenuOpen, toggleMobileMenu }) => {
     const checkScreenSize = () => {
       const mobile = window.innerWidth < 992;
       setIsMobile(mobile);
-      
+
       if (!mobile && isMobileMenuOpen) {
         toggleMobileMenu();
       }
     };
-    
+
     checkScreenSize();
     window.addEventListener('resize', checkScreenSize);
     return () => window.removeEventListener('resize', checkScreenSize);
@@ -28,13 +28,13 @@ const Header1 = ({ isMobileMenuOpen, toggleMobileMenu }) => {
     const observer = new IntersectionObserver(
       (entries) => {
         let currentActive = active;
-        
+
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
             currentActive = entry.target.id;
           }
         });
-        
+
         if (currentActive === active) {
           sections.forEach((section) => {
             const rect = section.getBoundingClientRect();
@@ -43,7 +43,7 @@ const Header1 = ({ isMobileMenuOpen, toggleMobileMenu }) => {
             }
           });
         }
-        
+
         if (currentActive !== active) {
           setActive(currentActive);
         }
@@ -69,7 +69,14 @@ const Header1 = ({ isMobileMenuOpen, toggleMobileMenu }) => {
     <>
       {/* Desktop Sidebar */}
       <header id="header" className="header dark-background d-flex flex-column">
-        <a href="/" onClick={(e) => { e.preventDefault(); window.location.href = '/'; }} className="profile-img-link">
+        <a
+          href="/"
+          onClick={(e) => {
+            e.preventDefault();
+            window.location.href = '/';
+          }}
+          className="profile-img-link"
+        >
           <div className="profile-img">
             <img
               src="/portfolio/assets/img/my-profile-img.jpg"
@@ -134,29 +141,29 @@ const Header1 = ({ isMobileMenuOpen, toggleMobileMenu }) => {
             <button className="mobile-close-btn" onClick={toggleMobileMenu}>
               ✕
             </button>
-            
+
             {/* Profile */}
             <div className="mobile-profile">
               <Link to="/" className="profile-img-link">
-          <div className="profile-img">
-            <img
-              src="assets/img/my-profile-img.jpg"
-              alt="Ali Marzoug"
-              className="mobile-profile-img"
-              style={{ width: "120px", height: "120px", objectFit: "cover" }}
-            />
-          </div>
-        </Link>
+                <div className="profile-img">
+                  <img
+                    src="assets/img/my-profile-img.jpg"
+                    alt="Ali Marzoug"
+                    className="mobile-profile-img"
+                    style={{ width: "120px", height: "120px", objectFit: "cover" }}
+                  />
+                </div>
+              </Link>
               <h3 className="mobile-name">Ali Marzoug</h3>
             </div>
-            
+
             {/* Navigation */}
             <nav className="mobile-nav">
               <ul>
                 <li>
-                  <HashLink 
-                    smooth to="#hero" 
-                    className={`mobile-nav-link ${active === "hero" ? "active" : ""}`} 
+                  <HashLink
+                    smooth to="#hero"
+                    className={`mobile-nav-link ${active === "hero" ? "active" : ""}`}
                     onClick={handleNavClick}
                   >
                     <i className="bi bi-house"></i> Home
@@ -164,9 +171,9 @@ const Header1 = ({ isMobileMenuOpen, toggleMobileMenu }) => {
                 </li>
 
                 <li>
-                  <HashLink 
-                    smooth to="#about" 
-                    className={`mobile-nav-link ${active === "about" ? "active" : ""}`} 
+                  <HashLink
+                    smooth to="#about"
+                    className={`mobile-nav-link ${active === "about" ? "active" : ""}`}
                     onClick={handleNavClick}
                   >
                     <i className="bi bi-person"></i> About
@@ -174,9 +181,9 @@ const Header1 = ({ isMobileMenuOpen, toggleMobileMenu }) => {
                 </li>
 
                 <li>
-                  <HashLink 
-                    smooth to="#skills" 
-                    className={`mobile-nav-link ${active === "skills" ? "active" : ""}`} 
+                  <HashLink
+                    smooth to="#skills"
+                    className={`mobile-nav-link ${active === "skills" ? "active" : ""}`}
                     onClick={handleNavClick}
                   >
                     <i className="bi bi-tools"></i> Skills
@@ -184,9 +191,9 @@ const Header1 = ({ isMobileMenuOpen, toggleMobileMenu }) => {
                 </li>
 
                 <li>
-                  <HashLink 
-                    smooth to="#resume" 
-                    className={`mobile-nav-link ${active === "resume" ? "active" : ""}`} 
+                  <HashLink
+                    smooth to="#resume"
+                    className={`mobile-nav-link ${active === "resume" ? "active" : ""}`}
                     onClick={handleNavClick}
                   >
                     <i className="bi bi-mortarboard-fill"></i> Education & Experience
@@ -194,9 +201,9 @@ const Header1 = ({ isMobileMenuOpen, toggleMobileMenu }) => {
                 </li>
 
                 <li>
-                  <HashLink 
-                    smooth to="#contact" 
-                    className={`mobile-nav-link ${active === "contact" ? "active" : ""}`} 
+                  <HashLink
+                    smooth to="#contact"
+                    className={`mobile-nav-link ${active === "contact" ? "active" : ""}`}
                     onClick={handleNavClick}
                   >
                     <i className="bi bi-geo-alt-fill"></i> Address
