@@ -87,7 +87,7 @@ const Header1 = ({ isMobileMenuOpen, toggleMobileMenu }) => {
           </div>
         </a>
 
-        <a to="/" className="logo d-flex align-items-center justify-content-center">
+        <a href="/" className="logo d-flex align-items-center justify-content-center">
           <h1 className="sitename">Ali Marzoug</h1>
         </a>
         <div className="social-links text-center">
