@@ -4,8 +4,16 @@
   "installCommand": "npm install --prefix frontend && npm install --prefix portfolio",
   "rewrites": [
     {
-      "source": "/portfolio/:path*",
+      "source": "/portfolio",
       "destination": "/portfolio/index.html"
+    },
+    {
+      "source": "/portfolio/:path*",
+      "destination": "/portfolio/:path*"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
     }
   ]
 }
