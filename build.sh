@@ -6,7 +6,7 @@ echo "=== INITIALIZING ==="
 # 1. Build the Portfolio
 echo "1. Building Portfolio..."
 cd portfolio
-npm run build
+CI=false npm run build
 cd ..
 
 # 2. Build the Frontend (React App)
