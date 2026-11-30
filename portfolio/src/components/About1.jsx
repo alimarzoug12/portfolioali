@@ -5,15 +5,8 @@ const About1 = () => {
     <section id="about" className="about section">
       <div className="container section-title" data-aos="fade-up">
         <h2>About</h2>
-          <p>Data Science engineering student at <strong>ESPRIT</strong> with
-                practical experience in full-stack development, machine learning
-                workflows, and AI-powered applications.</p>
-          <p>
-                Passionate about building solutions that balance usability,
-                intelligence, and performance. Recognized for a collaborative
-                mindset, adaptability, and a strong interest in applying AI to
-                solve real-world challenges.
-          </p>
+          <p>Data Science Engineer who has acquired expertise in dealing with end-to-end development and machine learning processes as well as having experience in good-quality AI programs like LLM agents and RAG systems.</p>
+          <p>He is dedicated to developing systems that combine usability, intelligence, and effectiveness. He is characterized by his teamwork nature, flexibility, and genuine interest in using AI to deal with current issues.</p>
       </div>
       <div className="container" data-aos="fade-up" data-aos-delay="100">
         <div className="row gy-4 justify-content-center">
@@ -36,7 +29,7 @@ const About1 = () => {
               </div>
               <div className="col-lg-6">
                 <ul>
-                  <li><i className="bi bi-chevron-right"></i> <strong>Age:</strong> <span>25</span></li>
+                  <li><i className="bi bi-chevron-right"></i> <strong>Age:</strong> <span>26</span></li>
                   <li><i className="bi bi-chevron-right"></i> <strong>Degree:</strong> <span>Engineer</span></li>
                   <li><i className="bi bi-chevron-right"></i> <strong>Email:</strong> <span>ali.marzoug15@gmail.com</span></li>
                   <li><i className="bi bi-chevron-right"></i> <strong>Freelance:</strong> <span>Available</span></li>

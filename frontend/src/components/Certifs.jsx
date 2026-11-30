@@ -30,7 +30,7 @@ const certifs = [
     link: "https://learn.nvidia.com/certificates?id=q0OY-MHGS420B0f5_D9cGA#"
   },
   {
-    title: "AI FOR ANOMALY DETECTION",
+    title: "APPLICATIONS OF AI FOR ANOMALY DETECTION",
     desc: "Design and deployment of AI models to identify abnormal patterns in data for predictive monitoring and risk detection.",
     provider: "NVIDIA",
     image: "/assets/img/applications-nvidia.png",

@@ -1028,8 +1028,12 @@ https://templatemo.com/tm-594-nexus-flow
 
         .features-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            grid-template-columns: repeat(3, 1fr);
             gap: 3rem;
+        }
+
+        .feature-card:last-child:nth-child(3n + 1) {
+            grid-column: 2;
         }
 
         .feature-card {
