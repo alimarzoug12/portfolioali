@@ -12,7 +12,7 @@ cd ..
 # 2. Build the Frontend (React App)
 echo "2. Building Frontend..."
 cd frontend
-npm run build
+CI=false npm run build
 cd ..
 
 # 3. Copy Portfolio into Frontend

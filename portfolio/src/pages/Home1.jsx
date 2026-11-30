@@ -1,6 +1,6 @@
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import About1 from '../components/About1';
-import Stats1 from '../components/Stats1';
+// import Stats1 from '../components/Stats1';
 import Skills1 from '../components/Skills1';
 import Resume1 from '../components/Resume1';
 import Contact1 from '../components/Contact1';

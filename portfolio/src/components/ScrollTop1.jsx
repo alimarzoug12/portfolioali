@@ -20,7 +20,7 @@ const ScrollTop1 = () => {
 
   return (
     <Waypoint onEnter={() => {}} onLeave={() => {}}>
-      <a href="#" id="scroll-top" className="scroll-top d-flex align-items-center justify-content-center" onClick={scrollToTop}>
+      <a href="#top" id="scroll-top" className="scroll-top d-flex align-items-center justify-content-center" onClick={scrollToTop}>
         <i className="bi bi-arrow-up-short"></i>
       </a>
     </Waypoint>
