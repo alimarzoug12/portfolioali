@@ -1,14 +1,25 @@
-echo "Copying portfolio build to frontend/build/portfolio..."
+#!/bin/bash
+set -e # IMPORTANT: This stops the script if any command fails, preventing fake successes
 
-# Remove old folder completely
-rm -rf ../frontend/build/portfolio 2>/dev/null || true
+echo "=== INITIALIZING ==="
 
-# Create the directory
-mkdir -p ../frontend/build/portfolio
+# 1. Build the Portfolio
+echo "1. Building Portfolio..."
+cd portfolio
+npm run build
+cd ..
 
-# Copy everything from portfolio/build into frontend/build/portfolio
-# Use -r and . to copy contents
-cp -r ./build/* ../frontend/build/portfolio/ 2>/dev/null || cp -r ./build/. ../frontend/build/portfolio/
+# 2. Build the Frontend (React App)
+echo "2. Building Frontend..."
+cd frontend
+npm run build
+cd ..
 
-echo "Copy done. Listing files:"
-ls -la ../frontend/build/portfolio || echo "No files copied!"
+# 3. Copy Portfolio into Frontend
+echo "3. Copying portfolio to frontend..."
+mkdir -p frontend/build/portfolio
+cp -r portfolio/build/. frontend/build/portfolio/
+
+echo "=== BUILD COMPLETE ==="
+echo "Listing files in frontend/build/portfolio:"
+ls -la frontend/build/portfolio
