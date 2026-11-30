@@ -15,7 +15,7 @@ export default function Education() {
             <div className="experience-form experience-content">
               <div className="timeline-header">
                 <h3>Engineering Degree in Data Science (in progress)</h3>
-                <span className="timeline-date">Sep 2023 - Present</span>
+                <span className="timeline-date">Sep 2023 - Oct 2026</span>
               </div>
               
 

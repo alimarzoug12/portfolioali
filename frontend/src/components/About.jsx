@@ -11,16 +11,11 @@ export default function About() {
 
             <div className="about-form about-content">
               <p>
-                Data Science engineering student at <strong>ESPRIT</strong> with
-                practical experience in full-stack development, machine learning
-                workflows, and AI-powered applications.
+                Data Science Engineer who has acquired expertise in dealing with end-to-end development and machine learning processes as well as having experience in good-quality AI programs like LLM agents and RAG systems.
               </p>
 
               <p>
-                Passionate about building solutions that balance usability,
-                intelligence, and performance. Recognized for a collaborative
-                mindset, adaptability, and a strong interest in applying AI to
-                solve real-world challenges.
+                He is dedicated to developing systems that combine usability, intelligence, and effectiveness. He is characterized by his teamwork nature, flexibility, and genuine interest in using AI to deal with current issues.
               </p>
             </div>
 

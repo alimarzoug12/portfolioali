@@ -2,17 +2,17 @@ const skills = [
   {
     icon: "🧠",
     title: "Languages & Frameworks",
-    desc: "Python, Java, C, JavaScript, PHP, HTML/CSS, React.js, Node.js, Symfony, SQL, PL/SQL"
+    desc: "Python, Java, C, JavaScript, PHP, HTML/CSS, React.js, Node.js, Symfony, SQL, PL/SQL, TypeScript, NestJS"
   },
   {
     icon: "🛠️",
     title: "Platforms & Tools",
-    desc: "GitHub, FastAPI, PostgreSQL, MongoDB, Neo4j, NoSQL, Bootstrap, Tailwind CSS, Linux, Power BI, Apache Kafka, Docker"
+    desc: "GitHub, FastAPI, PostgreSQL, MongoDB, Neo4j, NoSQL, Bootstrap, Tailwind CSS, Linux, Power BI, Apache Kafka, Docker, Prisma, Redis, Docker Compose, Nginx, GitHub Actions, Prometheus, Grafana, Sentry, Swagger, Stripe"
   },
   {
     icon: "📊",
     title: "AI Domains",
-    desc: "Multimodal AI, Recommendation Systems, Natural Language Processing (NLP), Time Series Forecasting, Sentiment Analysis"
+    desc: "Multimodal AI, Recommendation Systems, Natural Language Processing (NLP), Time Series Forecasting, Sentiment Analysis, RAG, LangChain, LangGraph, LLM Agents, Prompt Engineering, Conversational AI"
   },
   {
     icon: "🎨",

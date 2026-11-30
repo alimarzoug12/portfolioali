@@ -8,7 +8,7 @@ export default function Hero() {
         </h1>
 
         <p className="hero-subtitle">
-          Data Science Engineering Student in Esprit
+          Data Science Engineer
         </p>
 
         <div className="hero-buttons">
