@@ -69,7 +69,7 @@ const Header1 = ({ isMobileMenuOpen, toggleMobileMenu }) => {
     <>
       {/* Desktop Sidebar */}
       <header id="header" className="header dark-background d-flex flex-column">
-        <a to="/" className="profile-img-link">
+        <a href="/" onClick={(e) => { e.preventDefault(); window.location.href = '/'; }} className="profile-img-link">
           <div className="profile-img">
             <img
               src="/portfolio/assets/img/my-profile-img.jpg"
