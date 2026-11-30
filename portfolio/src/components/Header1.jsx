@@ -144,7 +144,14 @@ const Header1 = ({ isMobileMenuOpen, toggleMobileMenu }) => {
 
             {/* Profile */}
             <div className="mobile-profile">
-              <Link to="/" className="profile-img-link">
+              <a
+                href="/"
+                onClick={(e) => {
+                  e.preventDefault();
+                  window.location.href = '/';
+                }}
+                className="profile-img-link"
+              >
                 <div className="profile-img">
                   <img
                     src="assets/img/my-profile-img.jpg"
@@ -153,7 +160,7 @@ const Header1 = ({ isMobileMenuOpen, toggleMobileMenu }) => {
                     style={{ width: "120px", height: "120px", objectFit: "cover" }}
                   />
                 </div>
-              </Link>
+              </a>
               <h3 className="mobile-name">Ali Marzoug</h3>
             </div>
 
