@@ -186,23 +186,30 @@ h6 {
 }
 
 .header .social-links a {
-  font-size: 16px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: color-mix(in srgb, var(--default-color), transparent 90%);
-  color: var(--default-color);
-  margin: 0 2px;
-  border-radius: 50%;
-  text-align: center;
   width: 40px;
   height: 40px;
-  transition: 0.3s;
+  margin: 0 2px;
+  padding: 0;
+  border-radius: 0 !important;
+  background: transparent !important;
+  color: #fff !important;
+  transition: color 0.3s ease;
 }
 
-.header .social-links a:hover {
-  color: var(--contrast-color);
-  background: var(--accent-color);
+.header .social-links a i {
+  font-size: 30px;
+  line-height: 1;
+  color: inherit;
+  transition: color 0.3s ease;
+}
+
+.header .social-links a:hover,
+.header .social-links a:hover i {
+  color: #149ddd !important;
+  background: transparent !important;
 }
 
 @media (min-width: 1200px) {

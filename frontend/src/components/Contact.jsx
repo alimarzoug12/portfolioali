@@ -3,29 +3,35 @@ import { useRef, useState } from "react";
 
 export default function Contact() {
   const formRef = useRef();
-  const [status, setStatus] = useState("idle"); 
+  const [status, setStatus] = useState("idle");
   // idle | sending | sent | error
 
   const sendEmail = (e) => {
     e.preventDefault();
-
     setStatus("sending");
 
+    // Extract values manually for more control
+    const formData = new FormData(formRef.current);
+    const templateParams = {
+      from_name: formData.get("from_name"),
+      from_email: formData.get("from_email"),
+      message: formData.get("message"),
+    };
+
     emailjs
-      .sendForm(
+      .send(
         "service_xgtl531",
         "template_lzs4shq",
-        formRef.current,
+        templateParams, // Pass the object directly
         "yABYDI74hgGKfGNMn"
       )
       .then(() => {
         setStatus("sent");
         formRef.current.reset();
-
-        // Optional: reset button after few seconds
         setTimeout(() => setStatus("idle"), 3000);
       })
-      .catch(() => {
+      .catch((error) => {
+        console.error("EmailJS Error:", error);
         setStatus("error");
       });
   };
@@ -41,7 +47,7 @@ export default function Contact() {
             </div>
 
             <form ref={formRef} className="contact-form" onSubmit={sendEmail}>
-              
+
               <div className="form-group">
                 <label>Name</label>
                 <input
@@ -85,7 +91,7 @@ export default function Contact() {
                 {status === "sent" && "Message Sent ✓"}
                 {status === "error" && "Failed — Try Again"}
               </button>
-              
+
 
               {status === "error" && (
                 <p className="form-error">Transmission failed. Please retry.</p>

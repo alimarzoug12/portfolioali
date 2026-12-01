@@ -81,7 +81,7 @@ const Header1 = ({ isMobileMenuOpen, toggleMobileMenu }) => {
             <img
               src="/portfolio/assets/img/my-profile-img.jpg"
               alt="Ali Marzoug"
-              className="img-fluid rounded-circle"
+              className="mobile-profile-img"
               style={{ width: "120px", height: "120px", objectFit: "cover" }}
             />
           </div>
