@@ -18,3 +18,24 @@ html, body {
     overflow-x: hidden;
     max-width: 100vw;
 }
+
+/* FIX MOBILE OVERFLOW */
+.cyber-bg,
+.cyber-gradient,
+.particles,
+.grid-overlay,
+.grid-lines,
+.grid-glow,
+.scanlines,
+nav,
+.nav-container,
+.mobile-menu-overlay {
+    max-width: 100vw !important;
+    overflow: hidden !important; /* Stops content from spilling out */
+    box-sizing: border-box !important;
+}
+
+/* Specifically fix the navigation flexbox */
+.nav-container {
+    width: 100%;
+}
