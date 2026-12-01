@@ -2658,3 +2658,23 @@ nav {
     align-items: center !important;
   }
 }
+
+.mobile-menu-overlay {
+  height: 100vh !important;
+  height: 100dvh !important;
+}
+
+.mobile-menu-sidebar {
+  height: 100vh !important;
+  height: 100dvh !important;       /* visible height on phones */
+  box-sizing: border-box !important;
+  padding-bottom: 30px !important; /* space under the CV button */
+  overflow-y: auto !important;     /* still scrollable on very short screens */
+}
+
+/* tighter spacing on short phone screens so everything fits */
+@media (max-height: 700px) {
+  .mobile-nav-links li {
+    margin-bottom: 5px;
+  }
+}
